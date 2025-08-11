@@ -1,0 +1,23 @@
+# Imagens e pastas pesadas
+imagens/
+screenshots/
+additional/bkp/
+
+# Ignorar imagens em qualquer lugar
+**/*.png
+**/*.jpg
+**/*.jpeg
+**/*.gif
+**/*.webp
+
+# Node / Python / OS
+node_modules/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+
+# Arquivos JSON grandes de lotes (manter apenas exemplos pequenos como teste.json)
+questions_details_images_*.json
+
+
